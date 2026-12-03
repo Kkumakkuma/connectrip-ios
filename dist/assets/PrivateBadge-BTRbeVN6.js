@@ -1,0 +1,1 @@
+import{j as e,n as r}from"./ui-D4HmZqXn.js";const a=({isPrivate:n,className:s=""})=>n?e.jsxs("span",{className:`inline-flex items-center gap-1 rounded-full bg-surface-strong px-2 py-0.5 text-[12px] font-bold text-ink whitespace-nowrap ${s}`,children:[e.jsx(r,{size:11,"aria-hidden":"true"}),e.jsx("span",{children:"나만 보기"})]}):null;export{a as P};
